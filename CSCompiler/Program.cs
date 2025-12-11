@@ -1,13 +1,12 @@
-﻿using CSLang.Core;
+﻿using CSCompiler.Core;
 
-namespace CSLang
+namespace CSCompiler
 {
     internal class Program
     {
         static void Main(string[] args)
         {
             string code = @"
-
             static class Program
             {
                 int num2 = 34;
@@ -71,7 +70,6 @@ namespace CSLang
                     return;
                 }            
             }
-
         ";
             //new CsCompiler(code);
             Compiler c = new Compiler("output", code);

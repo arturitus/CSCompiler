@@ -5,7 +5,7 @@
 //using System.Diagnostics;
 //using System.Runtime.InteropServices;
 
-//namespace CSLang.Core
+//namespace CSCompiler.Core
 //{
 //    [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
 //    public delegate void Print(string d);

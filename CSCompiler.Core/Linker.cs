@@ -1,6 +1,6 @@
 ﻿using System.Diagnostics;
 
-namespace CSLang.Core
+namespace CSCompiler.Core
 {
     public class Linker
     {
